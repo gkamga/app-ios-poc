@@ -1,0 +1,248 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DE866CFAC8E6416BB37598D8 /* DishPlanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80A469B556694AAC962CA518 /* DishPlanApp.swift */; };
+		A48C335B57A74BABA2CF1011 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 254EB10AB8EF4F8BAE0C9500 /* Models.swift */; };
+		847208ECB6224FCE9CB0F133 /* MealPlanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CA0EB17B214C63BD8E78F5 /* MealPlanner.swift */; };
+		F64E19AAE02C4BF391E09A39 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37E178C0FECC47F8878C7E99 /* OnboardingView.swift */; };
+		519F472C39A94770B365ADD4 /* WeeklyPlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A901BE3309FC448C9FBA08F6 /* WeeklyPlanView.swift */; };
+		DFC0A36FF477491E988D026D /* GroceryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AEC86E23F464AE4B04971A4 /* GroceryListView.swift */; };
+		1F35BEF20BA142B68F6D6590 /* PantryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0CB1A44FE074AB3887B3D22 /* PantryView.swift */; };
+		BE45FDFE732940C9BAEC19EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5FE2B2658A3C4F15AD1C0DED /* Assets.xcassets */; };
+		CF3CBC9C2456407B905DE2DC /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1032E8B1364704AD6FA034 /* StoreService.swift */; };
+		2FF1606B641140E3A5658BBF /* SubscriptionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17E359D9A0CC47E3842A0016 /* SubscriptionManager.swift */; };
+		F800CB3BA513464F88AA45B8 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B8649D3616441983AC294A /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		385155FFC36445918815F535 /* DishPlan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DishPlan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		80A469B556694AAC962CA518 /* DishPlanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DishPlanApp.swift"; sourceTree = "<group>"; };
+		254EB10AB8EF4F8BAE0C9500 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Models/Models.swift"; sourceTree = "<group>"; };
+		40CA0EB17B214C63BD8E78F5 /* MealPlanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/MealPlanner.swift"; sourceTree = "<group>"; };
+		37E178C0FECC47F8878C7E99 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/OnboardingView.swift"; sourceTree = "<group>"; };
+		A901BE3309FC448C9FBA08F6 /* WeeklyPlanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/WeeklyPlanView.swift"; sourceTree = "<group>"; };
+		2AEC86E23F464AE4B04971A4 /* GroceryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/GroceryListView.swift"; sourceTree = "<group>"; };
+		D0CB1A44FE074AB3887B3D22 /* PantryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/PantryView.swift"; sourceTree = "<group>"; };
+		5FE2B2658A3C4F15AD1C0DED /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0A1032E8B1364704AD6FA034 /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StoreService.swift"; sourceTree = "<group>"; };
+		17E359D9A0CC47E3842A0016 /* SubscriptionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/SubscriptionManager.swift"; sourceTree = "<group>"; };
+		48B8649D3616441983AC294A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/Theme.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+
+/* Begin PBXGroup section */
+		9FD80D8FDD5A4A5199343A3A = {
+			isa = PBXGroup;
+			children = (
+				2683459951B94FFE831EC593 /* DishPlan */,
+				40E28AC8899C43B3988928F6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		40E28AC8899C43B3988928F6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				385155FFC36445918815F535 /* DishPlan.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2683459951B94FFE831EC593 /* DishPlan */ = {
+			isa = PBXGroup;
+			children = (
+				80A469B556694AAC962CA518 /* DishPlanApp.swift */,
+				254EB10AB8EF4F8BAE0C9500 /* Models.swift */,
+				40CA0EB17B214C63BD8E78F5 /* MealPlanner.swift */,
+				37E178C0FECC47F8878C7E99 /* OnboardingView.swift */,
+				A901BE3309FC448C9FBA08F6 /* WeeklyPlanView.swift */,
+				2AEC86E23F464AE4B04971A4 /* GroceryListView.swift */,
+				D0CB1A44FE074AB3887B3D22 /* PantryView.swift */,
+				17E359D9A0CC47E3842A0016 /* SubscriptionManager.swift */,
+				0A1032E8B1364704AD6FA034 /* StoreService.swift */,
+				48B8649D3616441983AC294A /* Theme.swift */,
+				5FE2B2658A3C4F15AD1C0DED /* Assets.xcassets */,
+			);
+			path = DishPlan;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		518C7BB5E3674B2F802DC781 /* DishPlan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C268DA0EC1304AF19BC6D791 /* Build configuration list for PBXNativeTarget "DishPlan" */;
+			buildPhases = (
+				CC1976C5CB1546AF8B91702F /* Sources */,
+				783775485F1A4CB1B6F0EC00 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DishPlan;
+			productName = DishPlan;
+			productReference = 385155FFC36445918815F535 /* DishPlan.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4000AF7DCFD44D909458A63E /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = CF0441155ABF4D84BD36C0F8 /* Build configuration list for PBXProject "DishPlan" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9FD80D8FDD5A4A5199343A3A;
+			productRefGroup = 40E28AC8899C43B3988928F6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				518C7BB5E3674B2F802DC781 /* DishPlan */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		783775485F1A4CB1B6F0EC00 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE45FDFE732940C9BAEC19EC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC1976C5CB1546AF8B91702F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DE866CFAC8E6416BB37598D8 /* DishPlanApp.swift in Sources */,
+				A48C335B57A74BABA2CF1011 /* Models.swift in Sources */,
+				847208ECB6224FCE9CB0F133 /* MealPlanner.swift in Sources */,
+				F64E19AAE02C4BF391E09A39 /* OnboardingView.swift in Sources */,
+				519F472C39A94770B365ADD4 /* WeeklyPlanView.swift in Sources */,
+				DFC0A36FF477491E988D026D /* GroceryListView.swift in Sources */,
+				1F35BEF20BA142B68F6D6590 /* PantryView.swift in Sources */,
+				CF3CBC9C2456407B905DE2DC /* StoreService.swift in Sources */,
+				F800CB3BA513464F88AA45B8 /* Theme.swift in Sources */,
+				2FF1606B641140E3A5658BBF /* SubscriptionManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		470C717098954BA2BA31AED9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SDKROOT = iphoneos;
+				GCC_DYNAMIC_NO_PIC = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		386860D794DC4CD5AC3148CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		5F2A7937CAFD476BA96B5237 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DishPlan;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this to measure how our own ads bring people to DishPlan. You can decline.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.geodev.dishplan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Debug;
+		};
+		84D0546D59CD44F3A18237CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = DishPlan;
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "We use this to measure how our own ads bring people to DishPlan. You can decline.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.geodev.dishplan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CF0441155ABF4D84BD36C0F8 /* Build configuration list for PBXProject "DishPlan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				470C717098954BA2BA31AED9 /* Debug */,
+				386860D794DC4CD5AC3148CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C268DA0EC1304AF19BC6D791 /* Build configuration list for PBXNativeTarget "DishPlan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F2A7937CAFD476BA96B5237 /* Debug */,
+				84D0546D59CD44F3A18237CE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4000AF7DCFD44D909458A63E /* Project object */;
+}

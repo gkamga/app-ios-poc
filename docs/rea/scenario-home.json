@@ -1,0 +1,7 @@
+{
+  "browser": {"mode": "connect", "cdp_endpoint": "http://127.0.0.1:9222", "target_id": "59B3F9E1C9D010C9133D1A6468C2DEFF"},
+  "start_url": {"url": "https://tapcook.co/", "query": []},
+  "environment": {"viewport": {"width": 430, "height": 932, "device_scale_factor": 2}, "locale": "en-US", "timezone": "America/New_York", "color_scheme": "light", "reduced_motion": "reduce", "service_workers": "block"},
+  "actions": [{"step_id": "settle", "action": "wait_for_timeout", "duration_ms": 2000}],
+  "capture": {"at_end": ["dom", "accessibility", "screenshot", "url"], "after_each_step": [], "events": [], "network": {"request_body": false, "response_body": false, "header_values": false}}
+}

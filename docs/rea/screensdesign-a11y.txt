@@ -1,0 +1,733 @@
+- document:
+  - main:
+    - link "ScreensDesign home":
+      - /url: /
+    - search "Search ScreensDesign":
+      - button "Search apps"
+      - combobox "Search apps, screens and developers"
+    - navigation "Main":
+      - link "Browse library":
+        - /url: /library
+        - text: Library
+      - link "MCP":
+        - /url: /mcp/
+      - button "Switch to dark mode"
+      - link "Go Pro":
+        - /url: /pricing/
+    - navigation "Breadcrumb":
+      - list:
+        - listitem:
+          - link "App library":
+            - /url: /library
+        - listitem: "TapCook: Budget Meal Plans"
+    - complementary:
+      - 'link "Open TapCook: Budget Meal Plans in the App Store"':
+        - /url: https://apps.apple.com/us/app/tapcook-budget-meal-plans/id6769601354
+        - 'img "TapCook: Budget Meal Plans app icon"'
+      - 'heading "TapCook: Budget Meal Plans" [level=1]'
+      - text: Released Jul 17, 2026 Food & Drink
+      - link "Save app":
+        - /url: /pricing/
+      - term: Revenue
+      - definition: $285.7k
+      - term: Installs
+      - definition: 96.7k
+      - paragraph: Developer
+      - heading "TestMaxx" [level=2]:
+        - link "TestMaxx":
+          - /url: /developers/testmaxx/
+      - group "App actions":
+        - link "Use with MCP":
+          - /url: /mcp/setup?reference=2930
+        - link "Similar apps":
+          - /url: "#similar-apps"
+        - link "App insights":
+          - /url: /pricing/
+          - text: Insights
+        - link "Download app screens":
+          - /url: /pricing/
+          - text: Download
+    - complementary "App Store screenshots":
+      - button "Open App Store screenshot 1":
+        - 'img "TapCook: Budget Meal Plans App Store screenshot 1"'
+      - button "Open App Store screenshot 2":
+        - 'img "TapCook: Budget Meal Plans App Store screenshot 2"'
+      - button "Open App Store screenshot 3":
+        - 'img "TapCook: Budget Meal Plans App Store screenshot 3"'
+      - button "Open App Store screenshot 4":
+        - 'img "TapCook: Budget Meal Plans App Store screenshot 4"'
+    - text: System Tracking Prompt Free preview until 0:26
+    - slider "Video timeline": "1.4"
+    - button "Previous captured screen":
+      - img
+    - button "Back 10 seconds":
+      - img
+    - button "Pause":
+      - img
+    - button "Forward 10 seconds":
+      - img
+    - button "Next captured screen":
+      - img
+    - strong: 0:01
+    - text: / 6:11
+    - button "Playback speed, 1×": 1×
+    - button "Open fullscreen video":
+      - img
+    - complementary:
+      - heading "Chapters" [level=2]
+      - list:
+        - listitem:
+          - button "System Tracking Prompt 00:00 - 00:03":
+            - strong: System Tracking Prompt
+            - text: 00:00 - 00:03
+        - listitem:
+          - button "Welcome Carousel 00:03 - 00:09":
+            - strong: Welcome Carousel
+            - text: 00:03 - 00:09
+        - listitem:
+          - button "ZIP Code Entry 00:09 - 00:12":
+            - strong: ZIP Code Entry
+            - text: 00:09 - 00:12
+        - listitem:
+          - button "Store Selection 00:13 - 00:20":
+            - strong: Store Selection
+            - text: 00:13 - 00:20
+        - listitem:
+          - button "System Notification Prompt 00:21 - 00:23":
+            - strong: System Notification Prompt
+            - text: 00:21 - 00:23
+        - listitem:
+          - button "Household Size 00:23 - 00:27":
+            - strong: Household Size
+            - text: 00:23 - 00:27
+        - listitem:
+          - button "Cooking Nights 00:28 - 00:34":
+            - strong: Cooking Nights
+            - text: 00:28 - 00:34
+        - listitem:
+          - button "Pantry Inventory 00:35 - 00:47":
+            - strong: Pantry Inventory
+            - text: 00:35 - 00:47
+        - listitem:
+          - button "Budget Slider 00:48 - 00:56":
+            - strong: Budget Slider
+            - text: 00:48 - 00:56
+        - listitem:
+          - button "Primary Goal 00:57 - 01:00":
+            - strong: Primary Goal
+            - text: 00:57 - 01:00
+        - listitem:
+          - button "Diet Type 01:01 - 01:09":
+            - strong: Diet Type
+            - text: 01:01 - 01:09
+        - listitem:
+          - button "Specific Diets 01:10 - 01:14":
+            - strong: Specific Diets
+            - text: 01:10 - 01:14
+        - listitem:
+          - button "Appliance Selection 01:15 - 01:18":
+            - strong: Appliance Selection
+            - text: 01:15 - 01:18
+        - listitem:
+          - button "Allergies 01:19 - 01:21":
+            - strong: Allergies
+            - text: 01:19 - 01:21
+        - listitem:
+          - button "Dislikes 01:22 - 01:25":
+            - strong: Dislikes
+            - text: 01:22 - 01:25
+        - listitem:
+          - button "Social Proof & Rating 01:26 - 01:34":
+            - strong: Social Proof & Rating
+            - text: 01:26 - 01:34
+        - listitem:
+          - button "Referral Code 01:35 - 01:36":
+            - strong: Referral Code
+            - text: 01:35 - 01:36
+        - listitem:
+          - button "Plan Generation Transition 01:37 - 01:39":
+            - strong: Plan Generation Transition
+            - text: 01:37 - 01:39
+        - listitem:
+          - button "Plan Generation Loading 01:40 - 01:54":
+            - strong: Plan Generation Loading
+            - text: 01:40 - 01:54
+        - listitem:
+          - button "Hard Paywall 01:55 - 02:16":
+            - strong: Hard Paywall
+            - text: 01:55 - 02:16
+        - listitem:
+          - button "Viewing and Cooking a Meal 02:17 - 02:30":
+            - strong: Viewing and Cooking a Meal
+            - text: 02:17 - 02:30
+        - listitem:
+          - button "Modifying the Meal Plan 02:30 - 03:19":
+            - strong: Modifying the Meal Plan
+            - text: 02:30 - 03:19
+        - listitem:
+          - button "Updating Kitchen Inventory 03:54 - 04:17":
+            - strong: Updating Kitchen Inventory
+            - text: 03:54 - 04:17
+        - listitem:
+          - button "Adjusting Plan Settings 04:18 - 04:41":
+            - strong: Adjusting Plan Settings
+            - text: 04:18 - 04:41
+        - listitem:
+          - button "Managing Grocery List 04:42 - 05:27":
+            - strong: Managing Grocery List
+            - text: 04:42 - 05:27
+    - heading "Onboarding flow, Paywall & Inside the App" [level=2]
+    - paragraph: "Watch the full screen-by-screen UX video of TapCook: Budget Meal Plans with onboarding, paywall, and every core flow."
+    - button "Larger screens"
+    - 'button "TapCook: Budget Meal Plans screen 1 at 00:00"':
+      - img "Splash screen for the TapCook app featuring a centered cloud tap logo and brand name on a plain white background."
+    - 'button "TapCook: Budget Meal Plans screen 2 at 00:02"':
+      - img "Permissions modal for TapCook requesting app tracking transparency, overlaid on the welcome and onboarding screen."
+    - 'button "TapCook: Budget Meal Plans screen 3 at 00:04"':
+      - img "TapCook onboarding screen featuring a recipe carousel, a Get Started button, and login links."
+    - 'button "TapCook: Budget Meal Plans screen 4 at 00:05"':
+      - img "TapCook onboarding screen featuring a central carousel of phone mockups, a value proposition, and a Get Started button."
+    - 'button "TapCook: Budget Meal Plans screen 5 at 00:07"':
+      - img "TapCook onboarding screen featuring a central app mockup carousel, a Get Started button, and login options at the bottom."
+    - 'button "TapCook: Budget Meal Plans screen 6 at 00:12"':
+      - img "TapCook onboarding screen prompting for a ZIP code, displaying a filled input field and a numeric keypad."
+    - 'button "TapCook: Budget Meal Plans screen 7 at 00:14"':
+      - img "TapCook onboarding screen showing a search stores nearby status with a map illustration, progress bar, and pagination indicator."
+    - 'button "TapCook: Budget Meal Plans screen 8 at 00:20"':
+      - img "Store selection onboarding screen with a grid of four grocery stores, the Target card selected, and a Continue button."
+    - 'button "TapCook: Budget Meal Plans screen 9 at 00:22"':
+      - img "TapCook onboarding permissions screen with a system notification request modal displayed over the question about household size and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 10 at 00:27"':
+      - img "TapCook onboarding screen asking how many people you are cooking for, with a serving size counter set to 2, a kid-friendly dinners toggle, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 11 at 00:34"':
+      - img "TapCook onboarding screen asking which nights the user is cooking, with Tuesday, Thursday, Friday, and Saturday selected and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 12 at 00:42"':
+      - img "TapCook onboarding pantry selection screen with a grid of items, a savings summary, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 13 at 00:49"':
+      - img "TapCook onboarding budget setup screen displaying a ninety dollar budget input, a cheapest week toggle, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 14 at 00:55"':
+      - img "TapCook onboarding budget selection screen with a slider, a toggle card for the cheapest option, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 15 at 01:00"':
+      - img "TapCook onboarding pain point selection screen with Spending way too much on groceries selected and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 16 at 01:03"':
+      - img "TapCook onboarding screen for dietary preferences with options including Anything and a meal frequency slider, with a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 17 at 01:14"':
+      - img "TapCook onboarding screen asking about dietary preferences with a list of selectable diet cards, the High protein card selected, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 18 at 01:18"':
+      - img "TapCook onboarding screen for appliance selection with Oven and Slow cooker cards selected and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 19 at 01:21"':
+      - img "TapCook onboarding screen for selecting food allergies with a grid of options, Peanuts selected, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 20 at 01:25"':
+      - img "TapCook onboarding screen asking for foods to avoid, featuring a grid of selectable food cards with Cilantro selected and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 21 at 01:29"':
+      - img "App rating prompt modal overlay on TapCook asking users to rate the app, with submit and cancel buttons."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 22 at 01:30"':
+      - img "Feedback modal overlaying user reviews and social proof in the TapCook app, featuring a star rating and Write a Review button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 23 at 01:32"':
+      - img "TapCook onboarding social proof screen displaying user testimonials and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 24 at 01:36"':
+      - img "TapCook onboarding screen featuring an optional referral code input field, a submit button, and a skip button at the bottom."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 25 at 01:38"':
+      - img "TapCook onboarding completion screen with a success message, a personalization info card, and a Continue button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 26 at 01:43"':
+      - img "TapCook onboarding screen mapping four grocery stores in New York with a circular map graphic and pagination indicator."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 27 at 01:44"':
+      - img "TapCook onboarding screen featuring a central meal illustration, the text 'Finding the cheapest week that works', and a pagination indicator showing progress."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 28 at 01:49"':
+      - img "Loading screen for pricing a cart of 16 items at Target, featuring a central progress indicator and the Target logo."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 29 at 01:51"':
+      - img "TapCook home screen displaying this week's dinner list with horizontal date tabs and a bottom navigation bar."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 30 at 01:57"':
+      - img "TapCook paywall subscription modal highlighting grocery savings with a Try for Free button and no payment due now message."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 31 at 02:00"':
+      - img "Paywall screen offering a free trial with a notification reminder illustration, no payment due now, and a Continue for FREE button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 32 at 02:04"':
+      - img "Paywall subscription screen comparing monthly and yearly plans with a vertical timeline, showing the yearly plan selected and a trial button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 33 at 02:09"':
+      - img "Subscription purchase modal for TapCook Yearly showing a 1-week free trial followed by $29.99 per year with a timeline in the background."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 34 at 02:13"':
+      - img "Paywall subscription screen with a successful purchase modal overlay showing You're all set and an OK button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 35 at 02:18"':
+      - img "TapCook home screen displaying tonight's featured meal card with a Start Cooking button and a list of upcoming weekly dinners."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 36 at 02:22"':
+      - img "Recipe view for Sheet-Pan Pork Chops, Potatoes & Green Beans featuring a top hero image, ingredient list for two servings, and a close button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 37 at 02:25"':
+      - img "Serving size adjustment modal for Sheet-Pan Pork Chops, featuring a counter set to two and a Done button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 38 at 02:29"':
+      - img "Step-by-step cooking instructions with timed phases, a close button at the top right, and an I cooked it button at the bottom."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 39 at 02:31"':
+      - img "TapCook home screen displaying a featured cooked dinner, a weekly progress indicator, and a list of upcoming meals with swap options."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 40 at 02:38"':
+      - img "Meal swap modal displaying the current dinner being replaced and a grid of alternative recipe options with prep times and price adjustments."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 41 at 02:45"':
+      - img "Home dashboard for TapCook showing weekly dinner schedule, cooking progress, meal cards with details, and an undo notification."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 42 at 02:48"':
+      - img "TapCook home screen displaying a weekly meal plan with recipe cards, a cooking progress indicator, and an open menu for rescheduling meals."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 43 at 02:51"':
+      - img "Meal planning home screen with an open reschedule modal overlay listing days to move a dinner to, with Saturday selected."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 44 at 02:58"':
+      - img "Meal plan modification modal in the TapCook app displaying options to explain why a scheduled dinner is being changed."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 45 at 03:00"':
+      - img "Meal planning home screen displaying a weekly dinner list with a modal warning about leftover ingredients and action buttons."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 46 at 03:08"':
+      - img "Home screen for weekly meal planning with a feedback modal overlay and a grocery total card at the bottom."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 47 at 03:11"':
+      - img "Weekly meal planning home screen displaying dinner cards, a progress tracker, a grocery total summary, and a meal swap confirmation modal."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 48 at 03:17"':
+      - img "Meal planning home screen displaying a weekly dinner schedule, a grocery total summary, and a confirmation modal overlay."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 49 at 03:19"':
+      - img "Meal planning app home screen displaying a weekly dinner list, a grocery total summary, and a meal swap confirmation modal with an OK button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 50 at 03:24"':
+      - img "Recipe detail screen for Pork Chops with Mustard Pan Sauce, featuring preparation metadata, ingredient lists, and an I cooked it button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 51 at 03:26"':
+      - img "Share sheet displaying PDF document details and options to share via AirDrop, Mail, Notes, or save to files."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 52 at 03:31"':
+      - img "Recipe instruction screen detailing cooking steps and pan sauce preparation, featuring a feedback section and an I cooked it button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 53 at 03:34"':
+      - img "Recipe instruction screen showing step-by-step cooking directions, user feedback buttons, and a bottom button to undo the cooked status."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 54 at 03:43"':
+      - img "Home screen displaying this week's dinner schedule, individual meal cards with costs and prep times, and a grocery total summary."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 55 at 03:53"':
+      - img "TapCook meal plan screen showing an empty state for Nov 23-29 with a card to view this week's plan and a bottom navigation bar."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 56 at 03:55"':
+      - img "Kitchen dashboard displaying a savings summary card, a search bar, and a categorized list of ingredients with checkboxes."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 57 at 04:00"':
+      - img "Kitchen inventory dashboard displaying a summary card with savings and a categorized scrollable list of pantry ingredients to select from."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 58 at 04:18"':
+      - img "Meal planning dashboard displaying date tabs, a locked plan status card, and cooking preference settings with a bottom navigation bar."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 59 at 04:20"':
+      - img "TapCook plan screen with a modal overlay stating that this week is not open yet and an OK button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 60 at 04:30"':
+      - img "Shopping day selection form with a list of days and an explanatory paragraph, showing Automatic and Monday selected and a Done button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 61 at 04:43"':
+      - img "Grocery dashboard with an empty shopping list for the week, a custom items section, and an Add an item button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 62 at 04:52"':
+      - img "Custom item addition form modal in TapCook showing an input field filled with paper towels, helper text, and an Add button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 63 at 04:53"':
+      - img "Form modal for adding personal grocery items with an input field, helper text, and a list containing paper towels."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 64 at 04:57"':
+      - img "Grocery dashboard displaying a shopping list with custom items, date controls, and an add item button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 65 at 05:00"':
+      - img "Grocery dashboard with a weekly shopping list, an unmapped meal plan status card, and an option to add custom items."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 66 at 05:05"':
+      - img "Grocery dashboard displaying a weekly total cost summary card and a categorized shopping list with items from Target."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 67 at 05:09"':
+      - img "Grocery empty state screen with the Storing it tab selected and a message stating nothing to do."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 68 at 05:11"':
+      - img "Shopping day selection modal with a list of days of the week, explanatory text, and a Done button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 69 at 05:18"':
+      - img "Modal export screen detailing a two-step process to copy a grocery list and select between Instacart and DoorDash."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 70 at 05:20"':
+      - img "Modal instruction screen for exporting a copied grocery list to Instacart with a platform selector and an Open Instacart button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 71 at 05:23"':
+      - img "Share sheet modal containing a horizontal app row, an action icon grid, and a vertical list of actions with an Edit Actions button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 72 at 05:28"':
+      - img "TapCook profile settings screen displaying promotional cards for feedback and sharing, followed by a list of account management options and a bottom navigation bar."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 73 at 05:33"':
+      - img "Profile settings screen with feedback and sharing action cards, displaying an open system share sheet overlay at the bottom."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 74 at 05:39"':
+      - img "Favorites modal showing a saved recipe card for Pork Chops with Mustard Pan Sauce, preparation details, and a Done button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 75 at 05:42"':
+      - img "Hidden recipes settings modal listing two hidden recipe cards with Undo buttons and an explanation text at the bottom."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 76 at 05:47"':
+      - img "Creator code entry modal with an empty text input field, a disabled Continue button, and an active keyboard."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 77 at 05:52"':
+      - img "Household settings modal explaining meal plan sharing with a partner, featuring a Create a household code button and a join link."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 78 at 05:55"':
+      - img "Empty state modal titled Previous weeks, explaining that past cooked weeks will appear here for three weeks with a close button in the top right."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 79 at 06:00"':
+      - img "Notification settings modal overlaying a profile screen, with a list of toggleable meal planning alerts and a close button."
+      - text: Unlock Pro
+    - 'button "TapCook: Budget Meal Plans screen 80 at 06:03"':
+      - img "Profile settings screen displaying a vertical list of configuration options, a Fall theme toggle switch, and a bottom navigation bar with the You tab selected."
+      - text: Unlock Pro
+    - 'button "Read more about TapCook: Budget Meal Plans"'
+    - 'heading "About TapCook: Budget Meal Plans" [level=2]'
+    - paragraph: A meal planning app that generates weekly dinner menus and grocery lists based on local store price estimates.
+    - 'heading "Explore TapCook: Budget Meal Plans across ScreensDesign" [level=2]'
+    - list:
+      - listitem:
+        - 'link "TapCook: Budget Meal Plans App Store screenshots"':
+          - /url: /showcase/tapcook-budget-meal-plans
+    - 'heading "Apps similar to TapCook: Budget Meal Plans" [level=2]'
+    - list:
+      - listitem:
+        - link "Potto - meal planner Anete Ziedina Revenue $53.7k Installs <5k":
+          - /url: /apps/potto-meal-planner-recipes/
+          - heading "Potto - meal planner" [level=2]
+          - text: Anete Ziedina Revenue
+          - strong: $53.7k
+          - text: Installs
+          - strong: <5k
+      - listitem:
+        - link "NeatEat Recipes & Meal Planner Streamline Merch LLC Revenue $405k Installs 194.3k":
+          - /url: /apps/neateat-meal-planner/
+          - heading "NeatEat Recipes & Meal Planner" [level=2]
+          - text: Streamline Merch LLC Revenue
+          - strong: $405k
+          - text: Installs
+          - strong: 194.3k
+      - listitem:
+        - 'link "Stashcook: Recipe Keeper Stashbox Ltd Revenue $18.7k Installs <5k"':
+          - /url: /apps/stashcook-recipe-keeper-pro/
+          - 'heading "Stashcook: Recipe Keeper" [level=2]'
+          - text: Stashbox Ltd Revenue
+          - strong: $18.7k
+          - text: Installs
+          - strong: <5k
+    - heading "Unlock all similar apps" [level=3]
+    - paragraph: See every comparable app, revenue, installs, and flows.
+    - link "Unlock Pro":
+      - /url: /pricing/
+    - list:
+      - listitem:
+        - heading "eMeals - Healthy Meal Plans" [level=2]
+        - text: eMeals, Inc. Revenue
+        - strong: $46.4k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Cooklist: Pantry Meals Recipes" [level=2]'
+        - text: Cooklist, Inc Revenue
+        - strong: $13.1k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Herbi: Meal Planner + Recipes" [level=2]'
+        - text: Tempo Labs Creative Ltd Revenue
+        - strong: $25.6k
+        - text: Installs
+        - strong: 10.4k
+      - listitem:
+        - heading "Mealime Meal Plans & Recipes" [level=2]
+        - text: Mealime Meal Plans Inc Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: 30k
+      - listitem:
+        - heading "Sidekick by Sorted Food" [level=2]
+        - text: Sorted Food Revenue
+        - strong: $18.9k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "mise - meal planner" [level=2]
+        - text: TEGS LABS LTD Revenue
+        - strong: $759.8k
+        - text: Installs
+        - strong: 237.4k
+      - listitem:
+        - heading "Eat This Much - Meal Planner" [level=2]
+        - text: Eat This Much Inc. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Pickle: Recipe & Meal Planner" [level=2]'
+        - text: The Feel Good Project Ltd Revenue
+        - strong: $208.3k
+        - text: Installs
+        - strong: 219.4k
+      - listitem:
+        - 'heading "SideСhef: Easy Cooking Recipes" [level=2]'
+        - text: SideChef Group Limited Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Mob: Meal Planner and Recipes" [level=2]'
+        - text: Mouth Group Limited Revenue
+        - strong: $211.4k
+        - text: Installs
+        - strong: 30.2k
+      - listitem:
+        - 'heading "NYT Cooking: Quick Tasty Meals" [level=2]'
+        - text: The New York Times Company Revenue
+        - strong: $1.6M
+        - text: Installs
+        - strong: 62.7k
+      - listitem:
+        - heading "Intent - Meal Planner" [level=2]
+        - text: Excipient, Inc. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Our Groceries Shopping List" [level=2]
+        - text: OurGroceries, Inc. Revenue
+        - strong: $17.6k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "AnyList: Grocery Shopping List" [level=2]'
+        - text: Purple Cover, Inc. Revenue
+        - strong: $177.1k
+        - text: Installs
+        - strong: 5.9k
+      - listitem:
+        - heading "Bring! Grocery Shopping List" [level=2]
+        - text: Bring! Labs AG Revenue
+        - strong: $13.7k
+        - text: Installs
+        - strong: 103.3k
+      - listitem:
+        - 'heading "ReciMe: Recipes & Meal Planner" [level=2]'
+        - text: ReciMe Pty Ltd Revenue
+        - strong: $1.7M
+        - text: Installs
+        - strong: 285.5k
+      - listitem:
+        - 'heading "Pestle: Recipe Manager" [level=2]'
+        - text: Will Bishop Revenue
+        - strong: $11.2k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Recipe Keeper" [level=2]
+        - text: Tudorspan Limited Revenue
+        - strong: $61.3k
+        - text: Installs
+        - strong: 9.8k
+      - listitem:
+        - 'heading "Osta: Save & Share Recipes" [level=2]'
+        - text: GENERAL DIGITAL CONNOISSEURS LTD. Revenue
+        - strong: $146.3k
+        - text: Installs
+        - strong: 121.5k
+      - listitem:
+        - 'heading "Deglaze: Cooking, Simplified" [level=2]'
+        - text: Deglazed LLC Revenue
+        - strong: $25.9k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Good Food: Recipe Finder" [level=2]'
+        - text: Immediate Media Company Limited Revenue
+        - strong: $210.7k
+        - text: Installs
+        - strong: 48k
+      - listitem:
+        - 'heading "Outfit Formulas: Style Planner" [level=2]'
+        - text: GYPO LLC. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Daily Bite: Save Recipes" [level=2]'
+        - text: Jasper Arandela Revenue
+        - strong: $12.6k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Pulse Checker. Calorie Manager" [level=2]
+        - text: BOYARD-INVEST, TOV Revenue
+        - strong: $10k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Crouton: Recipe Manager" [level=2]'
+        - text: Crouton LLC Revenue
+        - strong: $12.3k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "BuyBye - Budget Planner" [level=2]
+        - text: BuyBye Inc. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Little Lunches: Kids Meals" [level=2]'
+        - text: Little Lunches Corp. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Buddy: Budget Planner App" [level=2]'
+        - text: Buddy Budgeting AB Revenue
+        - strong: $125.8k
+        - text: Installs
+        - strong: 52.7k
+      - listitem:
+        - 'heading "CookShelf: Search Cookbooks" [level=2]'
+        - text: CookShelf Inc Revenue
+        - strong: $31.9k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Keto diet app－Low carb manager" [level=2]
+        - text: Zinaida Davydova Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Yoomla・Recipe Keeper & Planner" [level=2]
+        - text: Desidari Holding Ltd. Revenue
+        - strong: $24k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Feenko: Cancel Subscriptions" [level=2]'
+        - text: GotYourBack Technologies LTD Revenue
+        - strong: $111k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "EveryDollar: Budget Management" [level=2]'
+        - text: The Lampo Group Incorporated Revenue
+        - strong: $373k
+        - text: Installs
+        - strong: 158.1k
+      - listitem:
+        - heading "Cozi Family Organizer" [level=2]
+        - text: Cozi Revenue
+        - strong: $308.3k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Pam Fitness & Food" [level=2]
+        - text: PLR UG Revenue
+        - strong: $43.6k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Tally: The Anything Tracker" [level=2]'
+        - text: Kodeon, Inc. Revenue
+        - strong: $<5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Zest: Meal Planner & Recipes" [level=2]'
+        - text: Culi, Inc. Revenue
+        - strong: $10.3k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Eatr: Tasty Cooking Recipes" [level=2]'
+        - text: Eatr Revenue
+        - strong: $86.2k
+        - text: Installs
+        - strong: 31.9k
+      - listitem:
+        - heading "RP Diet Coach & Planner" [level=2]
+        - text: RP Strength, LLC Revenue
+        - strong: $96.9k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - 'heading "Chillio: Life Planner" [level=2]'
+        - text: COREMOVE LIMITED Revenue
+        - strong: $205.9k
+        - text: Installs
+        - strong: 26.5k
+      - listitem:
+        - heading "Playbook - Trainers & Workouts" [level=2]
+        - text: Playbook Technologies Inc Revenue
+        - strong: $29.4k
+        - text: Installs
+        - strong: 11.6k
+      - listitem:
+        - heading "MenuFit - Healthy Food & Deals" [level=2]
+        - text: Kosco Digital LLC Revenue
+        - strong: $337k
+        - text: Installs
+        - strong: 250.1k
+      - listitem:
+        - heading "The Body Coach Workout Planner" [level=2]
+        - text: The Body Coach Revenue
+        - strong: $297.1k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "All My Meals - Save Recipes" [level=2]
+        - text: NatiMate GmbH Revenue
+        - strong: $56.3k
+        - text: Installs
+        - strong: 14k
+      - listitem:
+        - heading "Pick Up Limes" [level=2]
+        - text: Pick Up Limes B.V. Revenue
+        - strong: $28.5k
+        - text: Installs
+        - strong: <5k
+      - listitem:
+        - heading "Her 75" [level=2]
+        - text: My Viral Agent Revenue
+        - strong: $27.2k
+        - text: Installs
+        - strong: <5k
+    - complementary "About this listing":
+      - paragraph:
+        - text: ScreensDesign is an independent design research library and is not affiliated with TestMaxx. All trademarks and app assets belong to their respective owners.
+        - link "App owner?":
+          - /url: /copyright/removal-request/
